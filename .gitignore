@@ -1,0 +1,6 @@
+data/
+*.txt
+lightning_logs/
+.ipynb_checkpoints/
+__pycache__/
+*.ckpt
